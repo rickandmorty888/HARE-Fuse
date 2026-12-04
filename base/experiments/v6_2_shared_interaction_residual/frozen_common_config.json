@@ -1,0 +1,11 @@
+{
+  "version": "v6.2.2-frozen-common-train-only",
+  "bound": 0.35,
+  "correction_penalty": 1.0,
+  "minimum_auroc_gain": 0.005,
+  "nll_tolerance": 0.002,
+  "brier_tolerance": 0.001,
+  "maximum_saturation_ratio": 0.1,
+  "source_lock": "results/versioned_experiments/v6_2_1_bound_regularization_audit/PASS_V6_2_1_CROSS_DATASET_AUDIT.json",
+  "output_root": "results/versioned_experiments/v6_2_2_frozen_common_train_only"
+}

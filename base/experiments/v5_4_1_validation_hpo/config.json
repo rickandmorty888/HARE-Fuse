@@ -1,0 +1,31 @@
+{
+  "version": "v5.4",
+  "method": "Calibrated Latent Conditional Innovation Fusion",
+  "inner_folds": 5,
+  "embedding_dim": 16,
+  "residual_hidden_dim": 12,
+  "residual_bound": 0.5,
+  "encoder_epochs": 45,
+  "residual_epochs": 35,
+  "batch_size": 32,
+  "learning_rate": 0.0008,
+  "weight_decay": 0.0002,
+  "residual_shrinkage": 0.001,
+  "innovation_ridge_alpha": 10.0,
+  "scale_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "minimum_auxiliary_gain": 0.001,
+  "selection_tolerance": 0.001,
+  "anchor_auroc_tolerance": 0.01,
+  "anchor_brier_tolerance": 0.005,
+  "calibration_folds": 5,
+  "calibration_C": 1.0,
+  "fixed_seed": 8540,
+  "default_permutations": 20,
+  "output_root": "results/versioned_experiments/v5_4_calibrated_latent_conditional_fusion"
+}

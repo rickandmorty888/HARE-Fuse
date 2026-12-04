@@ -1,0 +1,21 @@
+{
+  "version": "v6.2.1-bound-regularization-audit",
+  "bounds": [
+    0.15,
+    0.25,
+    0.35,
+    0.5
+  ],
+  "correction_penalties": [
+    0.0,
+    0.05,
+    0.2,
+    1.0
+  ],
+  "calibration_nll_tolerance": 0.002,
+  "calibration_brier_tolerance": 0.001,
+  "maximum_saturation_ratio": 0.1,
+  "minimum_auroc_gain": 0.0,
+  "reference_probability_tolerance": 1e-07,
+  "output_root": "results/versioned_experiments/v6_2_1_bound_regularization_audit"
+}

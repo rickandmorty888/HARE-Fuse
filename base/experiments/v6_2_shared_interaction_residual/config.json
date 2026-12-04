@@ -1,0 +1,24 @@
+{
+  "version": "v6.2-train-only-smoke",
+  "method": "Anchor-protected paired shared-interaction residual",
+  "common_components": 4,
+  "residual_hidden_dim": 16,
+  "residual_bound": 0.5,
+  "residual_dropout": 0.1,
+  "residual_lr": 0.0003,
+  "residual_weight_decay": 0.0001,
+  "residual_epochs": 100,
+  "residual_batch_size": 64,
+  "scale_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "selection_tolerance": 0.0001,
+  "minimum_auxiliary_gain": 0.005,
+  "permutations": 20,
+  "fixed_seed": 8620,
+  "output_root": "results/versioned_experiments/v6_2_shared_interaction_residual"
+}
