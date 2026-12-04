@@ -2,6 +2,8 @@
 
 Training sources for the ABIDE-I and ADHD200 results in the manuscript's main comparison table.
 
+![Motivation for HARE-Fuse, showing how view utility changes across contexts and how a reliable anchor receives bounded corrections.](docs/assets/motivation-landscape.png)
+
 - **8-expert model**. The base training code fits the expert scores, cross-fits the family encoders and residual heads, and estimates admission weights from training-fold evidence. Fusion adds the gated, bounded corrections to the anchor logits.
 - **11-expert model**. The extension trains BolT, STAGIN, and ASD-DiagNet separately and adds their gated corrections to the frozen base member logits. Each member is converted to a probability before averaging.
 
